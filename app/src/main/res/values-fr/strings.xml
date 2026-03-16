@@ -99,13 +99,15 @@
 	<item>Allemand</item>
 	<item>Suisse Allemand</item>
 	<item>Français</item>
+	<item>Néerlandais</item>
 	</string-array>
 	<string-array name="pref_language_values">
-		<item></item> <!-- empty string means “follow system” -->
+		<item></item> <!-- empty string means "follow system" -->
 		<item>en</item> <!-- only BCP-47 tags;  -->
 		<item>de</item>
 		<item>de-CH</item>
 		<item>fr</item>
+		<item>nl</item>
 	</string-array>
 	<!-- for notifications -->
 	<string name="notifyText">⚠️ Des lunettes intelligentes sont peut-être à proximité</string>
@@ -123,7 +125,9 @@
 Appareil: %1$s
 RSSI: %2$d dBm
 Raison: %3$s
-Entreprise: %4$s]]></string>
+Entreprise: %4$s
+⚠️ WARNING! HARASSING someone because you think they are wearing a covert surveillance device can be a criminal offence. It may even be a more serious offence than using such a device.
+⚠️ DO NOT HARASS ANYONE AT ALL.⚠️ ]]></string>
 	<string name="notification_unknown_device">Appareil inconnu</string>
 
 	<!-- Foreground service notification -->
